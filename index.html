@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prabhat Jana | Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(90deg, #6366f1, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .skill-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100">
+
+    <nav class="fixed w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0 font-bold text-xl tracking-wider gradient-text">PRABHAT.J</div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="hover:text-indigo-400 px-3 py-2 text-sm font-medium transition-colors">Home</a>
+                        <a href="#about" class="hover:text-indigo-400 px-3 py-2 text-sm font-medium transition-colors">About</a>
+                        <a href="#skills" class="hover:text-indigo-400 px-3 py-2 text-sm font-medium transition-colors">Skills</a>
+                        <a href="#projects" class="hover:text-indigo-400 px-3 py-2 text-sm font-medium transition-colors">Projects</a>
+                        <a href="#contact" class="bg-indigo-600 hover:bg-indigo-700 px-4 py-2 rounded-lg text-sm font-medium transition-colors">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-slate-300 hover:text-white focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 py-4 space-y-2">
+            <a href="#home" class="block hover:text-indigo-400 py-2">Home</a>
+            <a href="#about" class="block hover:text-indigo-400 py-2">About</a>
+            <a href="#skills" class="block hover:text-indigo-400 py-2">Skills</a>
+            <a href="#projects" class="block hover:text-indigo-400 py-2">Projects</a>
+            <a href="#contact" class="block hover:text-indigo-400 py-2">Contact</a>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-32 pb-20 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-12">
+            <div class="flex-1 text-center md:text-left">
+                <h2 class="text-indigo-500 font-semibold tracking-wide uppercase mb-2">Available for Work</h2>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6">Hi, I'm <span class="gradient-text">Prabhat Jana</span></h1>
+                <p class="text-xl text-slate-400 mb-8 max-w-2xl">Aspiring Software Engineer with experience building cross-platform mobile apps using Flutter, Dart, and REST APIs. Passionate about clean architecture and automation.</p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                    <a href="#projects" class="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-3 rounded-full font-medium transition-all transform hover:scale-105">View Projects</a>
+                    <a href="https://github.com/iamthetwodigiter" target="_blank" class="border border-slate-700 hover:border-indigo-500 px-8 py-3 rounded-full font-medium transition-all flex items-center gap-2">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                </div>
+            </div>
+            <div class="flex-shrink-0">
+                <div class="relative w-64 h-64 md:w-80 md:h-80 group">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-full blur opacity-40 group-hover:opacity-75 transition duration-1000"></div>
+                    <img id="profile-img" src="https://github.com/iamthetwodigiter.png" alt="Prabhat Jana" 
+                         onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?fit=crop&w=500&h=500&q=80'"
+                         class="relative rounded-full w-full h-full object-cover border-4 border-slate-900 shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-slate-800/30">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6 flex items-center gap-3">
+                        <span class="w-10 h-1 bg-indigo-500 inline-block"></span> About Me
+                    </h2>
+                    <p class="text-slate-300 leading-relaxed mb-6">
+                        I am currently pursuing a B.Tech in Information Technology at Meghnad Saha Institute of Technology (2022-2026). My journey in software engineering is fueled by a passion for solving real-world problems through code. 
+                    </p>
+                    <p class="text-slate-300 leading-relaxed mb-6">
+                        With a CGPA of 7.84, I have balanced my academic rigor with hands-on experience as a Mobile App Developer at Megatronix, where I led the development of critical event platforms and mentored juniors.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-slate-900/50 p-4 rounded-xl border border-slate-700">
+                            <h4 class="text-indigo-400 font-bold text-lg">1st Place</h4>
+                            <p class="text-sm text-slate-400">Competitive Coding (TechXtra & Paridhi)</p>
+                        </div>
+                        <div class="bg-slate-900/50 p-4 rounded-xl border border-slate-700">
+                            <h4 class="text-indigo-400 font-bold text-lg">500+</h4>
+                            <p class="text-sm text-slate-400">App Downloads Delivered</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-slate-900 p-8 rounded-2xl border border-slate-700 shadow-xl">
+                    <h3 class="text-xl font-semibold mb-6">Quick Info</h3>
+                    <ul class="space-y-4">
+                        <li class="flex justify-between border-b border-slate-800 pb-2">
+                            <span class="text-slate-400">Location</span>
+                            <span>Kolkata, India</span>
+                        </li>
+                        <li class="flex justify-between border-b border-slate-800 pb-2">
+                            <span class="text-slate-400">Education</span>
+                            <span>B.Tech in IT</span>
+                        </li>
+                        <li class="flex justify-between border-b border-slate-800 pb-2">
+                            <span class="text-slate-400">Experience</span>
+                            <span>Mobile App Developer</span>
+                        </li>
+                        <li class="flex justify-between pb-2">
+                            <span class="text-slate-400">Email</span>
+                            <span class="text-indigo-400">jana.prabhat@example.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">Tech Stack & Expertise</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="skill-card bg-slate-800 p-6 rounded-xl border border-slate-700 text-center">
+                    <i class="fas fa-mobile-alt text-4xl text-indigo-500 mb-4"></i>
+                    <h3 class="font-semibold mb-2">Flutter & Dart</h3>
+                    <p class="text-xs text-slate-400">Riverpod, Provider, Clean Arch</p>
+                </div>
+                <div class="skill-card bg-slate-800 p-6 rounded-xl border border-slate-700 text-center">
+                    <i class="fas fa-server text-4xl text-purple-500 mb-4"></i>
+                    <h3 class="font-semibold mb-2">Backend</h3>
+                    <p class="text-xs text-slate-400">Flask, FastAPI, JWT, OAuth</p>
+                </div>
+                <div class="skill-card bg-slate-800 p-6 rounded-xl border border-slate-700 text-center">
+                    <i class="fas fa-database text-4xl text-blue-500 mb-4"></i>
+                    <h3 class="font-semibold mb-2">Databases</h3>
+                    <p class="text-xs text-slate-400">Firebase, Firestore, Hive</p>
+                </div>
+                <div class="skill-card bg-slate-800 p-6 rounded-xl border border-slate-700 text-center">
+                    <i class="fas fa-cogs text-4xl text-emerald-500 mb-4"></i>
+                    <h3 class="font-semibold mb-2">DevOps</h3>
+                    <p class="text-xs text-slate-400">Docker, GitHub Actions, Vercel</p>
+                </div>
+            </div>
+            
+            <div class="mt-12 flex flex-wrap justify-center gap-3">
+                <span class="px-4 py-2 bg-slate-800 rounded-full border border-slate-700 text-sm">Python</span>
+                <span class="px-4 py-2 bg-slate-800 rounded-full border border-slate-700 text-sm">Java</span>
+                <span class="px-4 py-2 bg-slate-800 rounded-full border border-slate-700 text-sm">C</span>
+                <span class="px-4 py-2 bg-slate-800 rounded-full border border-slate-700 text-sm">Asynchronous Programming</span>
+                <span class="px-4 py-2 bg-slate-800 rounded-full border border-slate-700 text-sm">Git & GitHub</span>
+                <span class="px-4 py-2 bg-slate-800 rounded-full border border-slate-700 text-sm">RESTful APIs</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 bg-slate-800/30 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12">Featured Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-700 group hover:border-indigo-500 transition-colors">
+                    <div class="h-48 bg-indigo-900/50 relative">
+                        <img src="https://images.unsplash.com/photo-1614680376593-902f74cc0d41?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity" alt="Melodia">
+                        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                            <a href="https://github.com/iamthetwodigiter" class="bg-white text-slate-900 p-3 rounded-full mx-2"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Melodia</h3>
+                        <p class="text-slate-400 text-sm mb-4">Music streaming app with YouTube API, offline caching (Hive), and dynamic theming.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-1 rounded border border-indigo-500/20">Flutter</span>
+                            <span class="text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-1 rounded border border-indigo-500/20">Riverpod</span>
+                        </div>
+                        <span class="text-emerald-400 text-xs font-medium"><i class="fas fa-download mr-1"></i> 640+ Downloads</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-700 group hover:border-indigo-500 transition-colors">
+                    <div class="h-48 bg-purple-900/50 relative">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity" alt="Megatronix">
+                        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                            <a href="https://github.com/iamthetwodigiter" class="bg-white text-slate-900 p-3 rounded-full mx-2"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Megatronix</h3>
+                        <p class="text-slate-400 text-sm mb-4">Event registration platform for MSIT. Built with JWT auth and real-time push notifications.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-[10px] bg-purple-500/10 text-purple-400 px-2 py-1 rounded border border-purple-500/20">Flutter</span>
+                            <span class="text-[10px] bg-purple-500/10 text-purple-400 px-2 py-1 rounded border border-purple-500/20">REST API</span>
+                        </div>
+                        <span class="text-emerald-400 text-xs font-medium"><i class="fas fa-users mr-1"></i> 500+ Active Users</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-700 group hover:border-indigo-500 transition-colors">
+                    <div class="h-48 bg-emerald-900/50 relative">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity" alt="CLI Tool">
+                        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                            <a href="https://github.com/iamthetwodigiter" class="bg-white text-slate-900 p-3 rounded-full mx-2"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">FlutterFlowForge</h3>
+                        <p class="text-slate-400 text-sm mb-4">CLI developer tool on pub.dev to automate build pipelines and rename deployments.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-[10px] bg-emerald-500/10 text-emerald-400 px-2 py-1 rounded border border-emerald-500/20">Dart</span>
+                            <span class="text-[10px] bg-emerald-500/10 text-emerald-400 px-2 py-1 rounded border border-emerald-500/20">CLI</span>
+                        </div>
+                        <span class="text-emerald-400 text-xs font-medium"><i class="fas fa-bolt mr-1"></i> Automation Tool</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="py-20 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">Achievements & Recognition</h2>
+            <div class="space-y-6">
+                <div class="flex items-center gap-6 p-6 bg-slate-800 rounded-xl border-l-4 border-indigo-500">
+                    <div class="bg-indigo-500/20 p-4 rounded-full text-indigo-400"><i class="fas fa-trophy text-2xl"></i></div>
+                    <div>
+                        <h4 class="text-lg font-bold">1st Place - 360 CodeCraft Hackathon 2025</h4>
+                        <p class="text-slate-400">Developed AI-based education platform in 10 hours at IEM.</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-6 p-6 bg-slate-800 rounded-xl border-l-4 border-purple-500">
+                    <div class="bg-purple-500/20 p-4 rounded-full text-purple-400"><i class="fas fa-award text-2xl"></i></div>
+                    <div>
+                        <h4 class="text-lg font-bold">3rd Place - Campus Solution Hackathon 2025</h4>
+                        <p class="text-slate-400">Built student management system in 6 hours at TINT.</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-6 p-6 bg-slate-800 rounded-xl border-l-4 border-emerald-500">
+                    <div class="bg-emerald-500/20 p-4 rounded-full text-emerald-400"><i class="fas fa-medal text-2xl"></i></div>
+                    <div>
+                        <h4 class="text-lg font-bold">1st Place - Competitive Coding</h4>
+                        <p class="text-slate-400">Winner at TechXtra 2023 and Paridhi 2023 (MSIT).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-slate-900 border-t border-slate-800 px-4">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-8 italic">Let's Build Something Great</h2>
+            <p class="text-slate-400 mb-12 max-w-xl mx-auto">I'm currently looking for internship opportunities and freelance projects. Feel free to reach out if you want to collaborate!</p>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-8 mb-16">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-slate-800 rounded-full flex items-center justify-center border border-slate-700">
+                        <i class="fas fa-envelope text-indigo-500"></i>
+                    </div>
+                    <span class="text-lg">+91 9800297679</span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-slate-800 rounded-full flex items-center justify-center border border-slate-700">
+                        <i class="fas fa-map-marker-alt text-indigo-500"></i>
+                    </div>
+                    <span class="text-lg">Kolkata, India</span>
+                </div>
+            </div>
+
+            <div class="flex justify-center gap-6">
+                <a href="https://github.com/iamthetwodigiter" target="_blank" class="text-4xl text-slate-500 hover:text-white transition-colors"><i class="fab fa-github"></i></a>
+                <a href="#" class="text-4xl text-slate-500 hover:text-blue-500 transition-colors"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="text-4xl text-slate-500 hover:text-indigo-400 transition-colors"><i class="fas fa-paper-plane"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-slate-500 text-sm border-t border-slate-800">
+        <p>&copy; 2024 Prabhat Jana. Built with Flutter, Tailwind & Coffee.</p>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+        
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => menu.classList.add('hidden'));
+        });
+    </script>
+</body>
+</html>
